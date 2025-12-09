@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: gray;
+  font-family: system-ui, sans-serif;
+  margin: 0;
+}
+
+nav {
+    display: flex;
+    background-color: white;
+    padding: 8px 16px;
+    justify-content: space-between;
+    /* width: 460px; */
+
+}
+
+#destinations {
+    display: flex;
+    width: 460px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#actions {
+    display: flex;
+    align-items: center;
+    width: 180px;
+    justify-content: space-between;
+}
+
+p {
+  margin: 0;
+}
+
+section {
+    /* display: flex; */
+    height: 460px;
+    background-color: black;
+    color: white;
+    padding: 24px 72px;
+}
+
+#hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* padding: 50px, 0; */
+    width: 100%;
+    height: 460px;
+    justify-content: space-around;
+
+}
+
+#headers {
+    display: flex;
+    flex-direction: column;
+    /* gap: -90px; */
+    /* align-items: center; Couldn't identify how to reduce the gap between the two header sentences.*/ 
+    /* justify-content: space-around; */
+    /* padding: 86px; */
+    /* margin:  */
+}
+
+#trending {
+    display: flex;
+    justify-content: space-evenly;
+    width: 520px;
+    align-items: center;
+    /* COuldn't identify how next to modify this section to reach the exact style. */
+}
+
+h1,
+h2 {
+  text-align: center;
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 32px;
+}
+
+h2 {
+  font-size: 16px;
+  margin-bottom: 0;
+}
+
+input {
+  height: 58px;
+  width: 80%;
+  max-width: 600px;
+  border-radius: 29px;
+  border: 0px;
+  padding: 0 24px;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 35px;
+    row-gap: 30px;
+    background-color: white;
+    padding: 32px 72px;
+}
+
+nav button {
+  background-color: #ea4c89;
+  border-radius: 8px;
+  padding: 10px 16px;
+  border: 0;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.img-placeholder {
+    /* display: flex; */
+    width: 355px;
+    height: 270px;
+    background-color: gray;
+    border-radius: 8px;
+    /* padding: -15px; COuldn't figure out how to reduce the gap between the placeholders a bit more.*/
+}
+
+.card-footer {
+    display: flex;    
+    font-size: 14px;
+    justify-content: space-between;
+}
+
+.card-footer * {
+  margin-top: 8px;
+}
+
+#subnav {
+    display: flex;
+    padding: 32px 72px 0;
+    background-color: white;
+    justify-content: space-between;
+}
+
+#subnav button {
+  border-radius: 8px;
+  padding: 10px 16px;
+  border: 1px solid black;
+  background-color: white;
+}
+
+#trending p {
+  background-color: white;
+  color: black;
+  border-radius: 50px;
+  padding: 6px 15px;
+}
